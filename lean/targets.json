@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-213214-24E0-AlternatingReciprocalPrimeGapPowerConvergenceThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "950173be6542e7e16ad0a66f635908130d7239dff88595c592567f767a680ee4",
+      "source": {
+        "revision": "35b7d5ef39e29e20e25edeaf1a518aa015e91f31",
+        "path": "README.md",
+        "sha256": "b3aede1e0cbdbdb297128ac1d9581002cd126629cbd46c4d082d10bbe7db4b11",
+        "authors": [
+          "Terence Tao"
+        ],
+        "locator": "Section 5, p. 15, concluding paragraph after equation (5.3), proposing the half-power threshold.",
+        "prior_credit": "Tao proposes the precise threshold as a heuristic extension of the earlier index-weighted series question."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the sequence of real partial sums below converge exactly when the real exponent satisfies $\\theta>1/2$?\n\n$$\\sum_{n=1}^N\\frac{(-1)^n}{n^{\\theta}d_n}$$",
+          "title": "Tao’s convergence threshold for power-weighted alternating reciprocal prime gaps",
+          "value": "The target fixes ordinary convergence through the ordered sequence of finite partial sums."
+        },
+        "zh": {
+          "statement": "下列实数部分和序列是否恰好在实指数 $\\theta>1/2$ 时收敛？\n\n$$\\sum_{n=1}^N\\frac{(-1)^n}{n^{\\theta}d_n}$$",
+          "title": "Tao 的素数间隔倒数交错级数幂权收敛阈值",
+          "value": "目标用按原顺序求和所得的有限部分和序列定义通常意义的收敛。"
+        }
+      }
+    }
+  }
 }
